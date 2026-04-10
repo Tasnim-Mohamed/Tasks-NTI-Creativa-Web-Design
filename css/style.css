@@ -1,0 +1,109 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    line-height: 1.5;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+:root{
+    --mc1:gray;
+    --mc2:rgb(239, 237, 237);
+}
+#Numbers{
+    background-color: black;
+    height: 32rem;
+}
+.container{
+    margin-left: auto;
+    margin-right: auto;
+    width: 26%;
+}
+.number{
+    
+    text-align: center;
+    color: white;
+    box-shadow: rgb(77, 199, 167) 0px 10px 0px;
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 30px ;
+   
+}
+
+
+
+.calculator{
+    box-shadow: var(--mc1) 0px 0px 15px ;
+    padding: 10%;
+    
+}
+.calculator .lcd{
+    padding: 3%;
+    margin-bottom: 3%;
+    width: 100%; 
+    background-color: var(--mc2);
+   
+}
+.btn button{
+    width:20% ;
+    padding: 2%;
+    margin: 2%;
+    box-shadow: rgb(184, 182, 182) 5px 12px 15px ;
+    border-style: hidden;
+    
+}
+.num{
+    background-color: rgb(70, 133, 220);
+}
+.opreation{
+    background-color: rgb(235, 195, 33);
+}
+.c-btn{
+    background-color: red;
+    color: white;
+}
+.equal{
+    background-color: rgb(145, 240, 50);
+    
+}
+#JopForm{
+    box-shadow: var(--mc1) 0px 0px 15px ;
+}
+.content h3{
+    background-color: var(--mc1);
+}
+.content{
+    background-color: var(--mc2);
+    margin: 5%;
+}
+.information {
+   margin: 5% 2%;
+}
+
+.information input ,.information select{
+    width: 50%;
+    margin: 0.4rem;
+   
+}
+.container span{
+    color: brown;
+}
+#Res-App-Btn{
+    padding: 10%;
+    margin-left: 20%;
+}
+#Res-App-Btn button ,.container h1 {
+    color: white;
+    background-color: red;  
+}
+.container h2 ,span ,h1{
+    padding-left: 5%;
+    padding-top:2% ;
+}
+
+.container h1 span{
+    font-size:medium;
+    color: aliceblue;
+    padding: 0%;
+}
+
+
